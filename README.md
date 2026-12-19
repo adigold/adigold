@@ -16,10 +16,11 @@ Composer, soundscape designer, entrepreneur, founder of [AGsoundtrax](https://ag
 | [**AG AudioFlow**](https://github.com/adigold/AG_AudioFlow_OpenSource) | Right click any audio file on your Mac to convert, normalize or trim it. Also for [Raycast](https://github.com/adigold/AG-AudioFlow-Raycast). |
 | [**Looma.FM**](https://looma.fm) | Ambient music and guided meditation. [Raycast extension](https://github.com/adigold/adigold-raycast_looma_fm_extension). |
 
-#### 🛠 Tools for builders
+#### 🛠 Tools for builders and everyone else
 
 | | |
 | --- | --- |
+| [**Astricks.ai**](https://astricks.ai) | Watches the terms, privacy and refund policies of the services you use every day, and tells you in plain English when something really changes. |
 | [**AAT Tool**](https://github.com/adigold/AAT-Tool) | Pin or circle elements on your live Next.js app and get an agent ready prompt. A Claude Code skill. |
 | [**FlickerGrid**](https://flickergrid.vercel.app) | Generate animated flickering dot grid backgrounds. |
 | [**imgur Extension**](https://github.com/adigold/imgur-Extension) | Community extension for imgur with 50k+ users. |
